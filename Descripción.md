@@ -1,3 +1,4 @@
+![Logo UOC](img/logo_uoc.png)
 # Práctica 1: Web Scraping
 
 ## Descripción
