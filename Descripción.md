@@ -14,7 +14,8 @@ José Luis Rivas Calduch y Mariano Jiménez Barca
 * **scr/scraper_def.py:** Realiza el proceso de scraping.
 
 ## Ficheros con el dataset resultado del scraping
-* **csv/historico_indices_hipotecario_vivienda_{fecha obtención}.csv:** Fichero en csv con el resultado de *scraper_def.py*.
+* **csv/historico_indices_hipotecario_vivienda_{fecha obtención}.csv:** Fichero en csv con el resultado de *scraper_def.py*.  
+también en zenodo:  
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.4260703.svg)](https://doi.org/10.5281/zenodo.4260703)
 
 ## Documento PDF
