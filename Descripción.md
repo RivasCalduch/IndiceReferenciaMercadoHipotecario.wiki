@@ -16,6 +16,9 @@ José Luis Rivas Calduch y Mariano Jiménez Barca
 ## Ficheros con el dataset resultado del scraping
 * **csv/historico_indices_hipotecario_vivienda_{fecha obtención}.csv:** Fichero en csv con el resultado de *scraper_def.py*.
 
+## Documento PDF
+* **doc/historico_indices.pdf:** Documento pdf con el contenido del proyecto.
+
 ## Recursos
 
 * **Subirats Maté, Laila; Pérez Trenard, Diego O.; Calvo González, Mireia (2019)** Introducción al ciclo de la vida de los datos. UOC
