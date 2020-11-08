@@ -17,7 +17,7 @@ José Luis Rivas Calduch y Mariano Jiménez Barca
 * **csv/historico_indices_hipotecario_vivienda_{fecha obtención}.csv:** Fichero en csv con el resultado de *scraper_def.py*.
 
 ## Documento PDF
-* **doc/historico_indices.pdf:** Documento pdf con el contenido del proyecto.
+* **doc/historico_indices.pdf:** Documento pdf con el contenido del proyecto (incluye DOI a los datos de ZENODO).
 
 ## Recursos
 
